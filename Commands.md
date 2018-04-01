@@ -21,7 +21,7 @@ To stop current song use type:
 > 
 To clear queue type: 
 >!stop que
-
+Note: You should set your player name in RequestifyTF2 to make this work
 ## TTSPlugin
 
 Text To Speech plugin
